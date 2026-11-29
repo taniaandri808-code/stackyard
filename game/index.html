@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>STACKYARD — Physics Playground</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script type="importmap">{"imports":{"three":"./vendor/three.min.js"}}</script>
+</head>
+<body>
+  <div id="game"></div>
+  <div id="ui-root">
+    <header class="topbar"><div><span class="eyebrow">TOY CONSTRUCTION YARD</span><h1>STACKYARD</h1></div><div class="status"><span class="live-dot"></span><span id="status-text">SIMULATION LIVE</span></div></header>
+    <main id="hud"></main>
+    <div id="toast" class="toast"></div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
