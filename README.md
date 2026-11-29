@@ -1,5 +1,10 @@
 # STACKYARD
 
+[![make.fun · best-physics-sandbox-game-20261129-0300](https://make.fun/badge/best-physics-sandbox-game-20261129-0300.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
+[![rank](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/taniaandri808-code/stackyard/rank.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300/leaderboard)
+[![reward](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/taniaandri808-code/stackyard/reward.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
+
+
 STACKYARD is a 3D physics sandbox game set in a warm, toy-like construction yard. Spawn chunky parts, stack structures, build a house, launch projectiles, swing a wrecking ball, and trigger barrel chain reactions while the yard responds with gravity, collisions, friction, ramps, debris, dust, and soft shadows.
 
 ## Run
